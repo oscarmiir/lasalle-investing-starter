@@ -28,6 +28,6 @@ jobs:
       - uses: google-github-actions/setup-gcloud@v2
       - name: Identidad de Git para el commit de datos
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "oscarmiir"
+          git config user.email "342144056+oscarmiir@users.noreply.github.com"
       - run: bash scripts/actualizar.sh
