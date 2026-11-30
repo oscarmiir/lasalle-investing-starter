@@ -1,7 +1,7 @@
 {
   "engine": "pyspark",
   "version": "etl-v2",
-  "generated_at": "2026-11-28T16:50:42.740458+00:00",
+  "generated_at": "2026-11-30T15:45:39.174917+00:00",
   "status": "ok",
   "raw_root": "/workspace/lake/raw/yahoo",
   "lake_root": "/workspace/lake",
@@ -27,7 +27,7 @@
       "name": "integridad_raw",
       "action": "DETENER",
       "status": "ok",
-      "detail": "40 ficheros con huella SHA-256 verificada"
+      "detail": "55 ficheros con huella SHA-256 verificada"
     },
     {
       "name": "filas_rechazadas",
@@ -75,7 +75,7 @@
       "name": "frescura_del_corte",
       "action": "IDENTIFICAR",
       "status": "ok",
-      "detail": "corte 2026-11-27; fin pedido 2026-11-27; antigüedad 1 días"
+      "detail": "corte 2026-11-27; fin pedido 2026-11-27; antigüedad 3 días"
     },
     {
       "name": "senales_completas",
@@ -151,14 +151,20 @@
       "files": 15,
       "requested_start": "2024-11-01",
       "requested_end": "2026-11-27"
+    },
+    {
+      "download_id": "20261130T154431261176Z",
+      "files": 15,
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-11-27"
     }
   ],
   "counts": {
-    "read": 16975,
+    "read": 24760,
     "rejected": 0,
     "rejected_by_reason": {},
-    "valid": 16975,
-    "superseded_by_newer_download": 7770,
+    "valid": 24760,
+    "superseded_by_newer_download": 15555,
     "clean": 9205
   },
   "coverage": [
@@ -175,7 +181,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -183,7 +189,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -199,7 +205,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -207,7 +213,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -215,7 +221,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -223,7 +229,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -231,7 +237,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -247,7 +253,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -255,7 +261,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -279,7 +285,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -295,7 +301,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -319,7 +325,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -327,7 +333,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -335,7 +341,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -343,7 +349,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261128T164928274499Z",
+      "download_id": "20261130T154431261176Z",
       "currency": "USD"
     },
     {
@@ -489,7 +495,7 @@
       }
     ]
   },
-  "cut_age_days": 1,
+  "cut_age_days": 3,
   "parquet_reread": {
     "clean/prices": 9205,
     "quarantine/rejected": 0,
