@@ -1,7 +1,7 @@
 {
   "engine": "pyspark",
   "version": "etl-v2",
-  "generated_at": "2026-11-30T16:12:36.590990+00:00",
+  "generated_at": "2026-11-30T17:20:51.209209+00:00",
   "status": "ok",
   "raw_root": "/workspace/lake/raw/yahoo",
   "lake_root": "/workspace/lake",
@@ -27,7 +27,7 @@
       "name": "integridad_raw",
       "action": "DETENER",
       "status": "ok",
-      "detail": "55 ficheros con huella SHA-256 verificada"
+      "detail": "70 ficheros con huella SHA-256 verificada"
     },
     {
       "name": "filas_rechazadas",
@@ -157,14 +157,20 @@
       "files": 15,
       "requested_start": "2024-11-01",
       "requested_end": "2026-11-27"
+    },
+    {
+      "download_id": "20261130T171954514263Z",
+      "files": 15,
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-11-27"
     }
   ],
   "counts": {
-    "read": 24760,
+    "read": 32545,
     "rejected": 0,
     "rejected_by_reason": {},
-    "valid": 24760,
-    "superseded_by_newer_download": 15555,
+    "valid": 32545,
+    "superseded_by_newer_download": 23340,
     "clean": 9205
   },
   "coverage": [
@@ -181,7 +187,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -189,7 +195,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -205,7 +211,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -213,7 +219,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -221,7 +227,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -229,7 +235,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -237,7 +243,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -253,7 +259,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -261,7 +267,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -285,7 +291,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -301,7 +307,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -325,7 +331,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -333,7 +339,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -341,7 +347,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
@@ -349,7 +355,7 @@
       "sessions": 519,
       "first": "2024-11-01",
       "last": "2026-11-27",
-      "download_id": "20261130T154431261176Z",
+      "download_id": "20261130T171954514263Z",
       "currency": "USD"
     },
     {
