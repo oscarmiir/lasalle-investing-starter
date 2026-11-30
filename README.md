@@ -101,6 +101,15 @@ bash scripts/desplegar.sh                                       # 5. nueva versi
 3. **Comprobar que se ha publicado:** abrir la URL de la API y ver que `generated_at` tiene la fecha de hoy.
 4. **Guardar en Git** la carpeta raw nueva y los informes (`git add`, `git commit`, `git push`).
 
+**Automatización.** Los pasos anteriores están reunidos en `scripts/actualizar.sh`, que calcula solo la fecha de
+fin (último día laborable anterior a hoy), ejecuta todo el ciclo, despliega y guarda el resultado en Git
+(`bash scripts/actualizar.sh`; con `--sin-desplegar` se queda en `publish.py`). El workflow
+[`.github/workflows/actualizacion.yml`](.github/workflows/actualizacion.yml) lo ejecuta en GitHub Actions
+**cada sábado a las 09:00 UTC**, sin depender de ningún ordenador. Accede a Google Cloud sin claves mediante
+Workload Identity Federation: una cuenta de servicio (`github-deploy`) con permisos solo para desplegar, que
+únicamente puede usar este repositorio. Si un paso falla, el workflow se detiene, la API conserva la última
+selección correcta y GitHub avisa por correo. También se puede lanzar a mano desde la pestaña Actions.
+
 A tener en cuenta:
 
 - `--start 2024-11-01` no cambia: es el inicio de los dos años de historia con los que se calculan los indicadores.
