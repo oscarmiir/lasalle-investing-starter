@@ -1,7 +1,7 @@
 {
   "engine": "pyspark",
   "version": "etl-v2",
-  "generated_at": "2026-11-30T17:20:51.209209+00:00",
+  "generated_at": "2026-12-05T17:48:42.477171+00:00",
   "status": "ok",
   "raw_root": "/workspace/lake/raw/yahoo",
   "lake_root": "/workspace/lake",
@@ -27,7 +27,7 @@
       "name": "integridad_raw",
       "action": "DETENER",
       "status": "ok",
-      "detail": "70 ficheros con huella SHA-256 verificada"
+      "detail": "85 ficheros con huella SHA-256 verificada"
     },
     {
       "name": "filas_rechazadas",
@@ -63,7 +63,7 @@
       "name": "validacion_cruzada",
       "action": "IDENTIFICAR",
       "status": "ok",
-      "detail": "7770 cierres comparados, 2 fuera de tolerancia; sin cobertura: ninguno"
+      "detail": "7860 cierres comparados, 2 fuera de tolerancia; sin cobertura: ninguno"
     },
     {
       "name": "ultimo_cierre_confirmado",
@@ -75,7 +75,7 @@
       "name": "frescura_del_corte",
       "action": "IDENTIFICAR",
       "status": "ok",
-      "detail": "corte 2026-11-27; fin pedido 2026-11-27; antigüedad 3 días"
+      "detail": "corte 2026-12-04; fin pedido 2026-12-04; antigüedad 1 días"
     },
     {
       "name": "senales_completas",
@@ -89,15 +89,15 @@
       "status": "ok",
       "detail": {
         "escritas": {
-          "clean/prices": 9205,
+          "clean/prices": 9280,
           "quarantine/rejected": 0,
-          "curated/features_daily": 9205,
+          "curated/features_daily": 9280,
           "curated/features": 15
         },
         "releidas": {
-          "clean/prices": 9205,
+          "clean/prices": 9280,
           "quarantine/rejected": 0,
-          "curated/features_daily": 9205,
+          "curated/features_daily": 9280,
           "curated/features": 15
         }
       }
@@ -163,15 +163,21 @@
       "files": 15,
       "requested_start": "2024-11-01",
       "requested_end": "2026-11-27"
+    },
+    {
+      "download_id": "20261205T174745863039Z",
+      "files": 15,
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-04"
     }
   ],
   "counts": {
-    "read": 32545,
+    "read": 40405,
     "rejected": 0,
     "rejected_by_reason": {},
-    "valid": 32545,
-    "superseded_by_newer_download": 23340,
-    "clean": 9205
+    "valid": 40405,
+    "superseded_by_newer_download": 31125,
+    "clean": 9280
   },
   "coverage": [
     {
@@ -184,18 +190,18 @@
     },
     {
       "ticker": "AFRM",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
       "ticker": "AMD",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
@@ -208,42 +214,42 @@
     },
     {
       "ticker": "APP",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
       "ticker": "ASTS",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
       "ticker": "COIN",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
       "ticker": "CRWD",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
       "ticker": "GDX",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
@@ -256,18 +262,18 @@
     },
     {
       "ticker": "HOOD",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
       "ticker": "IONQ",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
@@ -288,10 +294,10 @@
     },
     {
       "ticker": "MRNA",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
@@ -304,10 +310,10 @@
     },
     {
       "ticker": "MU",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
@@ -328,34 +334,34 @@
     },
     {
       "ticker": "OKLO",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
       "ticker": "PLTR",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
       "ticker": "RKLB",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
       "ticker": "SOXL",
-      "sessions": 519,
+      "sessions": 524,
       "first": "2024-11-01",
-      "last": "2026-11-27",
-      "download_id": "20261130T171954514263Z",
+      "last": "2026-12-04",
+      "download_id": "20261205T174745863039Z",
       "currency": "USD"
     },
     {
@@ -381,134 +387,134 @@
     "by_ticker": [
       {
         "ticker": "MU",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 4.9e-05
       },
       {
         "ticker": "AMD",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 5.2e-05
       },
       {
         "ticker": "SOXL",
-        "compared": 518,
+        "compared": 524,
         "different": 1,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 0.013308
       },
       {
         "ticker": "PLTR",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 0.0
       },
       {
         "ticker": "APP",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 0.0
       },
       {
         "ticker": "CRWD",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 1e-06
       },
       {
         "ticker": "IONQ",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 0.0
       },
       {
         "ticker": "OKLO",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 0.0
       },
       {
         "ticker": "RKLB",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 0.0
       },
       {
         "ticker": "ASTS",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 0.0
       },
       {
         "ticker": "HOOD",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 0.0
       },
       {
         "ticker": "AFRM",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 0.0
       },
       {
         "ticker": "COIN",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 4.9e-05
       },
       {
         "ticker": "MRNA",
-        "compared": 518,
+        "compared": 524,
         "different": 0,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 0.0
       },
       {
         "ticker": "GDX",
-        "compared": 518,
+        "compared": 524,
         "different": 1,
-        "only_primary": 1,
+        "only_primary": 0,
         "only_second": 0,
         "max_diff": 0.012059
       }
     ]
   },
-  "cut_age_days": 3,
+  "cut_age_days": 1,
   "parquet_reread": {
-    "clean/prices": 9205,
+    "clean/prices": 9280,
     "quarantine/rejected": 0,
-    "curated/features_daily": 9205,
+    "curated/features_daily": 9280,
     "curated/features": 15
   },
-  "snapshot_date": "2026-11-27",
+  "snapshot_date": "2026-12-04",
   "companies": 15,
-  "features_sha256": "524d10812595c31b6aa355f497fe87b2a817d367d1560ae7330e9f6bbd9e3e48"
+  "features_sha256": "e6da813a1365bbb47b1867e5c7fdb4639bbcc5a458f67ee4357ecdd9f673d792"
 }

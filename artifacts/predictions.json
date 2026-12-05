@@ -1,49 +1,49 @@
 {
   "student": "Òscar Mir Sala",
-  "generated_at": "2026-11-30T17:21:18.261455+00:00",
+  "generated_at": "2026-12-05T17:49:12.535773+00:00",
   "predictions": [
     {
-      "ticker": "MRNA",
+      "ticker": "CRWD",
       "horizon": "1W",
       "rank": 1
     },
     {
-      "ticker": "PLTR",
+      "ticker": "IONQ",
       "horizon": "1W",
       "rank": 2
     },
     {
-      "ticker": "GDX",
+      "ticker": "MU",
       "horizon": "1W",
       "rank": 3
-    },
-    {
-      "ticker": "APP",
-      "horizon": "1M",
-      "rank": 1
-    },
-    {
-      "ticker": "MRNA",
-      "horizon": "1M",
-      "rank": 2
-    },
-    {
-      "ticker": "GDX",
-      "horizon": "1M",
-      "rank": 3
-    },
-    {
-      "ticker": "MRNA",
-      "horizon": "3M",
-      "rank": 1
-    },
-    {
-      "ticker": "APP",
-      "horizon": "3M",
-      "rank": 2
     },
     {
       "ticker": "CRWD",
+      "horizon": "1M",
+      "rank": 1
+    },
+    {
+      "ticker": "RKLB",
+      "horizon": "1M",
+      "rank": 2
+    },
+    {
+      "ticker": "IONQ",
+      "horizon": "1M",
+      "rank": 3
+    },
+    {
+      "ticker": "MRNA",
+      "horizon": "3M",
+      "rank": 1
+    },
+    {
+      "ticker": "CRWD",
+      "horizon": "3M",
+      "rank": 2
+    },
+    {
+      "ticker": "APP",
       "horizon": "3M",
       "rank": 3
     }
