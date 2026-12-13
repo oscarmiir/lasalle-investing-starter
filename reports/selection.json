@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-11",
   "universe": [
     "MU",
     "AMD",
@@ -19,232 +19,232 @@
   ],
   "candidates": [
     {
-      "ticker": "CRWD",
-      "horizon": "1W",
-      "score": 0.21853222210414885
-    },
-    {
-      "ticker": "IONQ",
-      "horizon": "1W",
-      "score": 0.21744175505840055
-    },
-    {
-      "ticker": "MU",
-      "horizon": "1W",
-      "score": 0.10481784843736057
-    },
-    {
-      "ticker": "MRNA",
-      "horizon": "1W",
-      "score": 0.0958614930278868
-    },
-    {
-      "ticker": "RKLB",
-      "horizon": "1W",
-      "score": 0.0815804200656141
-    },
-    {
-      "ticker": "AMD",
-      "horizon": "1W",
-      "score": 0.044267454945572195
-    },
-    {
-      "ticker": "GDX",
-      "horizon": "1W",
-      "score": 0.037111640927619816
-    },
-    {
-      "ticker": "PLTR",
-      "horizon": "1W",
-      "score": 0.023200427118712064
-    },
-    {
-      "ticker": "ASTS",
-      "horizon": "1W",
-      "score": 0.021437908005286374
-    },
-    {
-      "ticker": "AFRM",
-      "horizon": "1W",
-      "score": 0.008114752453791877
-    },
-    {
-      "ticker": "HOOD",
-      "horizon": "1W",
-      "score": 0.005487289037666749
-    },
-    {
-      "ticker": "SOXL",
-      "horizon": "1W",
-      "score": 0.0022130838463938138
-    },
-    {
       "ticker": "APP",
       "horizon": "1W",
-      "score": -0.04060878513525181
-    },
-    {
-      "ticker": "OKLO",
-      "horizon": "1W",
-      "score": -0.07182217483557721
+      "score": 0.14649095848938218
     },
     {
       "ticker": "COIN",
       "horizon": "1W",
-      "score": -0.1573333240392046
+      "score": 0.05499930612085057
     },
     {
-      "ticker": "CRWD",
-      "horizon": "1M",
-      "score": 0.21853222210414885
-    },
-    {
-      "ticker": "RKLB",
-      "horizon": "1M",
-      "score": 0.1984611969026078
-    },
-    {
-      "ticker": "IONQ",
-      "horizon": "1M",
-      "score": 0.1488836152578886
-    },
-    {
-      "ticker": "PLTR",
-      "horizon": "1M",
-      "score": 0.13774817930123495
-    },
-    {
-      "ticker": "AMD",
-      "horizon": "1M",
-      "score": 0.09719007864908316
+      "ticker": "AFRM",
+      "horizon": "1W",
+      "score": 0.04297099477829206
     },
     {
       "ticker": "MU",
-      "horizon": "1M",
-      "score": 0.0886548614138039
+      "horizon": "1W",
+      "score": 0.021485926358206134
+    },
+    {
+      "ticker": "PLTR",
+      "horizon": "1W",
+      "score": 0.0005559920217455411
+    },
+    {
+      "ticker": "RKLB",
+      "horizon": "1W",
+      "score": -0.01559610038502101
+    },
+    {
+      "ticker": "HOOD",
+      "horizon": "1W",
+      "score": -0.039841533321395776
+    },
+    {
+      "ticker": "GDX",
+      "horizon": "1W",
+      "score": -0.05744984662384073
+    },
+    {
+      "ticker": "MRNA",
+      "horizon": "1W",
+      "score": -0.08246984261921808
+    },
+    {
+      "ticker": "IONQ",
+      "horizon": "1W",
+      "score": -0.08337606746545484
+    },
+    {
+      "ticker": "AMD",
+      "horizon": "1W",
+      "score": -0.08396603295580578
+    },
+    {
+      "ticker": "OKLO",
+      "horizon": "1W",
+      "score": -0.09503967152411437
+    },
+    {
+      "ticker": "CRWD",
+      "horizon": "1W",
+      "score": -0.14803367069641762
+    },
+    {
+      "ticker": "SOXL",
+      "horizon": "1W",
+      "score": -0.15785534072112078
+    },
+    {
+      "ticker": "ASTS",
+      "horizon": "1W",
+      "score": -0.15981620852577888
     },
     {
       "ticker": "APP",
       "horizon": "1M",
-      "score": 0.07689855072784099
+      "score": 0.128290661145913
+    },
+    {
+      "ticker": "PLTR",
+      "horizon": "1M",
+      "score": 0.03790333604579969
     },
     {
       "ticker": "MRNA",
       "horizon": "1M",
-      "score": 0.037032066541782344
-    },
-    {
-      "ticker": "OKLO",
-      "horizon": "1M",
-      "score": 0.009622646676531201
-    },
-    {
-      "ticker": "GDX",
-      "horizon": "1M",
-      "score": -0.04306736246133763
-    },
-    {
-      "ticker": "ASTS",
-      "horizon": "1M",
-      "score": -0.09399244304108752
+      "score": 0.005741181432289404
     },
     {
       "ticker": "AFRM",
       "horizon": "1M",
-      "score": -0.10549373355072945
+      "score": -0.0040040532324890545
     },
     {
-      "ticker": "SOXL",
+      "ticker": "CRWD",
       "horizon": "1M",
-      "score": -0.10768804847793303
+      "score": -0.007039316385553022
+    },
+    {
+      "ticker": "GDX",
+      "horizon": "1M",
+      "score": -0.0455881111812369
+    },
+    {
+      "ticker": "MU",
+      "horizon": "1M",
+      "score": -0.07153543386780357
+    },
+    {
+      "ticker": "IONQ",
+      "horizon": "1M",
+      "score": -0.07943402731628751
+    },
+    {
+      "ticker": "RKLB",
+      "horizon": "1M",
+      "score": -0.14244019108585082
     },
     {
       "ticker": "HOOD",
       "horizon": "1M",
-      "score": -0.1303174622096734
+      "score": -0.18669507904679622
     },
     {
       "ticker": "COIN",
       "horizon": "1M",
-      "score": -0.3430260855204858
+      "score": -0.26661929026895026
+    },
+    {
+      "ticker": "OKLO",
+      "horizon": "1M",
+      "score": -0.27103650491184345
+    },
+    {
+      "ticker": "AMD",
+      "horizon": "1M",
+      "score": -0.2975023857150177
+    },
+    {
+      "ticker": "ASTS",
+      "horizon": "1M",
+      "score": -0.32253506075738597
+    },
+    {
+      "ticker": "SOXL",
+      "horizon": "1M",
+      "score": -0.5261135220353136
     },
     {
       "ticker": "MRNA",
       "horizon": "3M",
-      "score": 0.8421719610978914
-    },
-    {
-      "ticker": "CRWD",
-      "horizon": "3M",
-      "score": 0.26767570947920133
+      "score": 0.47686771846681575
     },
     {
       "ticker": "APP",
       "horizon": "3M",
-      "score": 0.2208710558448079
+      "score": 0.3836470921745069
     },
     {
       "ticker": "PLTR",
       "horizon": "3M",
-      "score": 0.06251511382248442
+      "score": 0.01019073811194375
     },
     {
       "ticker": "AFRM",
       "horizon": "3M",
-      "score": -0.08331482784323786
+      "score": -0.06749660594781277
     },
     {
-      "ticker": "RKLB",
+      "ticker": "CRWD",
       "horizon": "3M",
-      "score": -0.1149935414092282
-    },
-    {
-      "ticker": "AMD",
-      "horizon": "3M",
-      "score": -0.12255856736694179
+      "score": -0.07189631852495607
     },
     {
       "ticker": "GDX",
       "horizon": "3M",
-      "score": -0.14650937064752761
+      "score": -0.1870321746032137
     },
     {
-      "ticker": "IONQ",
+      "ticker": "RKLB",
       "horizon": "3M",
-      "score": -0.18244237504309171
+      "score": -0.19063099521082405
+    },
+    {
+      "ticker": "AMD",
+      "horizon": "3M",
+      "score": -0.24453291634278568
     },
     {
       "ticker": "MU",
       "horizon": "3M",
-      "score": -0.275038796221216
+      "score": -0.24503048128178995
+    },
+    {
+      "ticker": "IONQ",
+      "horizon": "3M",
+      "score": -0.30027237466869056
     },
     {
       "ticker": "HOOD",
       "horizon": "3M",
-      "score": -0.40192632226433794
+      "score": -0.40056616773958814
     },
     {
       "ticker": "COIN",
       "horizon": "3M",
-      "score": -0.4804049931097994
+      "score": -0.4523894242041455
     },
     {
       "ticker": "OKLO",
       "horizon": "3M",
-      "score": -0.5240575391689863
+      "score": -0.5552988328698888
     },
     {
       "ticker": "ASTS",
       "horizon": "3M",
-      "score": -0.552791774173864
+      "score": -0.6342996285759097
     },
     {
       "ticker": "SOXL",
       "horizon": "3M",
-      "score": -0.7121495407886527
+      "score": -0.7468828457540385
     }
   ],
-  "generated_at": "2026-12-05T17:49:12.535773+00:00",
+  "generated_at": "2026-12-13T00:57:44.422989+00:00",
   "strategy_sha256": "f0adab01466351fcb624f1f726c5d0fac8e1e395fdd851da65d6c8beefd16098",
-  "features_sha256": "e6da813a1365bbb47b1867e5c7fdb4639bbcc5a458f67ee4357ecdd9f673d792"
+  "features_sha256": "4933879b7cf512fb7199e5032352fb322326c373196e12a8071d2425d72645f4"
 }

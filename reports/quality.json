@@ -1,7 +1,7 @@
 {
   "engine": "pyspark",
   "version": "etl-v2",
-  "generated_at": "2026-12-05T17:48:42.477171+00:00",
+  "generated_at": "2026-12-13T00:57:14.860657+00:00",
   "status": "ok",
   "raw_root": "/workspace/lake/raw/yahoo",
   "lake_root": "/workspace/lake",
@@ -27,7 +27,7 @@
       "name": "integridad_raw",
       "action": "DETENER",
       "status": "ok",
-      "detail": "85 ficheros con huella SHA-256 verificada"
+      "detail": "100 ficheros con huella SHA-256 verificada"
     },
     {
       "name": "filas_rechazadas",
@@ -63,7 +63,7 @@
       "name": "validacion_cruzada",
       "action": "IDENTIFICAR",
       "status": "ok",
-      "detail": "7860 cierres comparados, 2 fuera de tolerancia; sin cobertura: ninguno"
+      "detail": "7935 cierres comparados, 2 fuera de tolerancia; sin cobertura: ninguno"
     },
     {
       "name": "ultimo_cierre_confirmado",
@@ -75,7 +75,7 @@
       "name": "frescura_del_corte",
       "action": "IDENTIFICAR",
       "status": "ok",
-      "detail": "corte 2026-12-04; fin pedido 2026-12-04; antigüedad 1 días"
+      "detail": "corte 2026-12-11; fin pedido 2026-12-11; antigüedad 2 días"
     },
     {
       "name": "senales_completas",
@@ -89,15 +89,15 @@
       "status": "ok",
       "detail": {
         "escritas": {
-          "clean/prices": 9280,
+          "clean/prices": 9355,
           "quarantine/rejected": 0,
-          "curated/features_daily": 9280,
+          "curated/features_daily": 9355,
           "curated/features": 15
         },
         "releidas": {
-          "clean/prices": 9280,
+          "clean/prices": 9355,
           "quarantine/rejected": 0,
-          "curated/features_daily": 9280,
+          "curated/features_daily": 9355,
           "curated/features": 15
         }
       }
@@ -169,15 +169,21 @@
       "files": 15,
       "requested_start": "2024-11-01",
       "requested_end": "2026-12-04"
+    },
+    {
+      "download_id": "20261213T005647524346Z",
+      "files": 15,
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
     }
   ],
   "counts": {
-    "read": 40405,
+    "read": 48340,
     "rejected": 0,
     "rejected_by_reason": {},
-    "valid": 40405,
-    "superseded_by_newer_download": 31125,
-    "clean": 9280
+    "valid": 48340,
+    "superseded_by_newer_download": 38985,
+    "clean": 9355
   },
   "coverage": [
     {
@@ -190,18 +196,18 @@
     },
     {
       "ticker": "AFRM",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
       "ticker": "AMD",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
@@ -214,42 +220,42 @@
     },
     {
       "ticker": "APP",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
       "ticker": "ASTS",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
       "ticker": "COIN",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
       "ticker": "CRWD",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
       "ticker": "GDX",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
@@ -262,18 +268,18 @@
     },
     {
       "ticker": "HOOD",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
       "ticker": "IONQ",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
@@ -294,10 +300,10 @@
     },
     {
       "ticker": "MRNA",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
@@ -310,10 +316,10 @@
     },
     {
       "ticker": "MU",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
@@ -334,34 +340,34 @@
     },
     {
       "ticker": "OKLO",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
       "ticker": "PLTR",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
       "ticker": "RKLB",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
       "ticker": "SOXL",
-      "sessions": 524,
+      "sessions": 529,
       "first": "2024-11-01",
-      "last": "2026-12-04",
-      "download_id": "20261205T174745863039Z",
+      "last": "2026-12-11",
+      "download_id": "20261213T005647524346Z",
       "currency": "USD"
     },
     {
@@ -387,7 +393,7 @@
     "by_ticker": [
       {
         "ticker": "MU",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -395,7 +401,7 @@
       },
       {
         "ticker": "AMD",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -403,7 +409,7 @@
       },
       {
         "ticker": "SOXL",
-        "compared": 524,
+        "compared": 529,
         "different": 1,
         "only_primary": 0,
         "only_second": 0,
@@ -411,7 +417,7 @@
       },
       {
         "ticker": "PLTR",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -419,7 +425,7 @@
       },
       {
         "ticker": "APP",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -427,7 +433,7 @@
       },
       {
         "ticker": "CRWD",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -435,7 +441,7 @@
       },
       {
         "ticker": "IONQ",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -443,7 +449,7 @@
       },
       {
         "ticker": "OKLO",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -451,7 +457,7 @@
       },
       {
         "ticker": "RKLB",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -459,7 +465,7 @@
       },
       {
         "ticker": "ASTS",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -467,7 +473,7 @@
       },
       {
         "ticker": "HOOD",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -475,7 +481,7 @@
       },
       {
         "ticker": "AFRM",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -483,7 +489,7 @@
       },
       {
         "ticker": "COIN",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -491,7 +497,7 @@
       },
       {
         "ticker": "MRNA",
-        "compared": 524,
+        "compared": 529,
         "different": 0,
         "only_primary": 0,
         "only_second": 0,
@@ -499,7 +505,7 @@
       },
       {
         "ticker": "GDX",
-        "compared": 524,
+        "compared": 529,
         "different": 1,
         "only_primary": 0,
         "only_second": 0,
@@ -507,14 +513,14 @@
       }
     ]
   },
-  "cut_age_days": 1,
+  "cut_age_days": 2,
   "parquet_reread": {
-    "clean/prices": 9280,
+    "clean/prices": 9355,
     "quarantine/rejected": 0,
-    "curated/features_daily": 9280,
+    "curated/features_daily": 9355,
     "curated/features": 15
   },
-  "snapshot_date": "2026-12-04",
+  "snapshot_date": "2026-12-11",
   "companies": 15,
-  "features_sha256": "e6da813a1365bbb47b1867e5c7fdb4639bbcc5a458f67ee4357ecdd9f673d792"
+  "features_sha256": "4933879b7cf512fb7199e5032352fb322326c373196e12a8071d2425d72645f4"
 }

@@ -1,0 +1,172 @@
+{
+  "source": "Nasdaq.com historical",
+  "files": [
+    {
+      "ticker": "MU",
+      "file": "MU.json",
+      "url": "https://api.nasdaq.com/api/quote/MU/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:49.147975+00:00",
+      "sha256": "ebcab7a77dc999a06553cdf77122157e65e129536632afb6a90c7a4476876de2",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "AMD",
+      "file": "AMD.json",
+      "url": "https://api.nasdaq.com/api/quote/AMD/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:49.962135+00:00",
+      "sha256": "4a29b230bae4ece5620bdd41795b9426e24b735632de698e9856f6dbfb777775",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "SOXL",
+      "file": "SOXL.json",
+      "url": "https://api.nasdaq.com/api/quote/SOXL/historical?assetclass=etf&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "etf",
+      "downloaded_at": "2026-12-13T00:56:50.916134+00:00",
+      "sha256": "c7abc2a737f6aea515786918731bbbb19bdfe9b976b6d960d431382e962eded4",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "PLTR",
+      "file": "PLTR.json",
+      "url": "https://api.nasdaq.com/api/quote/PLTR/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:51.705474+00:00",
+      "sha256": "daa5417f7e4a1dcf06af7dc3b04d69027cc5b2f2aa2afde3f3764448b7f3ccd8",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "APP",
+      "file": "APP.json",
+      "url": "https://api.nasdaq.com/api/quote/APP/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:52.500993+00:00",
+      "sha256": "862279dd7e44474ab0caa5ecc1da9414c366dfccb0c4ffa48afea9a070cc3a8b",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "CRWD",
+      "file": "CRWD.json",
+      "url": "https://api.nasdaq.com/api/quote/CRWD/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:53.342954+00:00",
+      "sha256": "61a209457e65cc7c0f43a18ef7376e7379f6fe7a0e20ae5f00bdb043bb19573d",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "IONQ",
+      "file": "IONQ.json",
+      "url": "https://api.nasdaq.com/api/quote/IONQ/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:54.170187+00:00",
+      "sha256": "c4fc7ecffbde5ea860501719187fd66d4b3881625f52e2f27e588d55beace50b",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "OKLO",
+      "file": "OKLO.json",
+      "url": "https://api.nasdaq.com/api/quote/OKLO/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:55.016218+00:00",
+      "sha256": "4b96db8cbba1bcd184b4f07b70a9c68faa66c3cb7779aba654ded944cba4b511",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "RKLB",
+      "file": "RKLB.json",
+      "url": "https://api.nasdaq.com/api/quote/RKLB/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:55.764606+00:00",
+      "sha256": "a69d6ba04d7511c2c1d2ad94f47918d0b0dd0cd43004a7ade20c0b7a6726906a",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "ASTS",
+      "file": "ASTS.json",
+      "url": "https://api.nasdaq.com/api/quote/ASTS/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:56.575441+00:00",
+      "sha256": "c4b8a9c4fc9477cb77a651485baaca17c1c726661268a431640817c935cf6da2",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "HOOD",
+      "file": "HOOD.json",
+      "url": "https://api.nasdaq.com/api/quote/HOOD/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:57.393831+00:00",
+      "sha256": "49da8dbdd4fd744358f9eb6821ac9f1ae0ff6cc0ca474ace45f51ab78c116119",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "AFRM",
+      "file": "AFRM.json",
+      "url": "https://api.nasdaq.com/api/quote/AFRM/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:58.230597+00:00",
+      "sha256": "b69c1b71c44c792deb8c8f4f0d980fcc1000f17aa55d146b19c39f5a552e33e1",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "COIN",
+      "file": "COIN.json",
+      "url": "https://api.nasdaq.com/api/quote/COIN/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:56:59.162881+00:00",
+      "sha256": "25eb8301931f93aaae35c2259811458080bedd3528ac584077cdde3f8f65f472",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "MRNA",
+      "file": "MRNA.json",
+      "url": "https://api.nasdaq.com/api/quote/MRNA/historical?assetclass=stocks&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "stocks",
+      "downloaded_at": "2026-12-13T00:57:00.020488+00:00",
+      "sha256": "f52a3f56a8427a9cc44529718e5955e819cbce066584d6b1e04c9892691503e9",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    },
+    {
+      "ticker": "GDX",
+      "file": "GDX.json",
+      "url": "https://api.nasdaq.com/api/quote/GDX/historical?assetclass=etf&fromdate=2024-11-01&todate=2026-12-11&limit=9999",
+      "provider": "Nasdaq.com historical",
+      "asset_class": "etf",
+      "downloaded_at": "2026-12-13T00:57:00.938822+00:00",
+      "sha256": "9a209f489a08248aad610b8a023d6ab58dd02ced7fee0de40cef1a87d68f3865",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-11"
+    }
+  ],
+  "not_covered": [],
+  "note": "Acceso web no oficial; cierres sin ajustar; usado para validar Yahoo."
+}
