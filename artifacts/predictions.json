@@ -1,24 +1,24 @@
 {
   "student": "Òscar Mir Sala",
-  "generated_at": "2026-12-13T00:57:44.422989+00:00",
+  "generated_at": "2026-12-19T14:54:40.815909+00:00",
   "predictions": [
     {
-      "ticker": "APP",
+      "ticker": "SOXL",
       "horizon": "1W",
       "rank": 1
     },
     {
-      "ticker": "COIN",
+      "ticker": "IONQ",
       "horizon": "1W",
       "rank": 2
     },
     {
-      "ticker": "AFRM",
+      "ticker": "AMD",
       "horizon": "1W",
       "rank": 3
     },
     {
-      "ticker": "APP",
+      "ticker": "IONQ",
       "horizon": "1M",
       "rank": 1
     },
@@ -28,17 +28,17 @@
       "rank": 2
     },
     {
-      "ticker": "MRNA",
+      "ticker": "APP",
       "horizon": "1M",
       "rank": 3
     },
     {
-      "ticker": "MRNA",
+      "ticker": "APP",
       "horizon": "3M",
       "rank": 1
     },
     {
-      "ticker": "APP",
+      "ticker": "MRNA",
       "horizon": "3M",
       "rank": 2
     },
