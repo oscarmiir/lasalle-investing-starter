@@ -1,0 +1,156 @@
+{
+  "source": "Yahoo Finance chart",
+  "files": [
+    {
+      "ticker": "MU",
+      "file": "MU.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MU?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:15.151635+00:00",
+      "sha256": "e0aa50586dbfe215576a639aa4a9551cb9e63bcde40ac0eb81d3d88a0d209ac8",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "AMD",
+      "file": "AMD.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AMD?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:15.233245+00:00",
+      "sha256": "e99701ee67cec34d711c33eecf91fef7e087298ffb9157d4f632ada9b7e3d4d3",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "SOXL",
+      "file": "SOXL.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXL?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:15.341789+00:00",
+      "sha256": "bcaf89e24424d27253db1520dce67cf103c6ae17e10b0c0f546a9acc2aee2e55",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "PLTR",
+      "file": "PLTR.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:15.455850+00:00",
+      "sha256": "fc3ebd6ae84010a512a0670764ab82a7332fae1d8aa323df9b8240f2f5f0fed7",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "APP",
+      "file": "APP.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/APP?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:15.542957+00:00",
+      "sha256": "f93a4f426d3c32b979a6a3d8cf7334837b7881ff91e44542b095d3132037b540",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "CRWD",
+      "file": "CRWD.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CRWD?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:15.625107+00:00",
+      "sha256": "edb821ba5651fb467506bc0235758ac51c2235a7720f813c63382fe062ffdf81",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "IONQ",
+      "file": "IONQ.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IONQ?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:15.680818+00:00",
+      "sha256": "1f4e6b97c5d121140cbdfee73e4c2eb295148a77b384659a5a1f97b57f12363d",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "OKLO",
+      "file": "OKLO.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/OKLO?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:15.755745+00:00",
+      "sha256": "73c739452ce050d2f13d3cbfe572a4cc260a1301824ce72f87b45bdbb5ea5277",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "RKLB",
+      "file": "RKLB.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/RKLB?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:15.828608+00:00",
+      "sha256": "e9683b0b6d7d13d4bba734d051c96ee886f8965be73d534aebdbb5403ad555e5",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "ASTS",
+      "file": "ASTS.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ASTS?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:15.924310+00:00",
+      "sha256": "63f37211bedde5917d73fe7a88167f4bc37f54e2b5bf5c927790b9d7ea524643",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "HOOD",
+      "file": "HOOD.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/HOOD?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:15.988460+00:00",
+      "sha256": "07d10f52abd358bf42c5f1c19ea5a366dbcf1e3db9492e6b4b99a78bd153b27f",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "AFRM",
+      "file": "AFRM.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AFRM?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:16.054873+00:00",
+      "sha256": "f6452f575ca384c9494f99c11cc8e53dc0386a0687a837fa655951a73c7689ef",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "COIN",
+      "file": "COIN.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/COIN?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:16.166030+00:00",
+      "sha256": "9adc338342e8d3c2249346c34d42b5354ee9bedc904da791e86490ae50d8045d",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "MRNA",
+      "file": "MRNA.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/MRNA?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:16.232627+00:00",
+      "sha256": "c48afc29a87ff7f2a011c4e114cfa9b27487536bd00c28f02bdcad702cdaf0e1",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    },
+    {
+      "ticker": "GDX",
+      "file": "GDX.json",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GDX?interval=1d&period1=1730419200&period2=1798243200",
+      "provider": "Yahoo Finance chart",
+      "downloaded_at": "2026-12-26T15:33:16.315211+00:00",
+      "sha256": "e68a4709ad7826bd389d98c39a2f3b99777be97c00d14aaee9c5a9679e2c7676",
+      "requested_start": "2024-11-01",
+      "requested_end": "2026-12-25"
+    }
+  ],
+  "note": "Snapshot de cierres diarios; acceso web no oficial, sujeto a disponibilidad del proveedor."
+}

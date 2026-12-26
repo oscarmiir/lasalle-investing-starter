@@ -1,34 +1,34 @@
 {
   "student": "Òscar Mir Sala",
-  "generated_at": "2026-12-19T14:54:40.815909+00:00",
+  "generated_at": "2026-12-26T15:34:07.213818+00:00",
   "predictions": [
     {
-      "ticker": "SOXL",
+      "ticker": "APP",
       "horizon": "1W",
       "rank": 1
     },
     {
-      "ticker": "IONQ",
+      "ticker": "COIN",
       "horizon": "1W",
       "rank": 2
     },
     {
-      "ticker": "AMD",
+      "ticker": "CRWD",
       "horizon": "1W",
       "rank": 3
     },
     {
-      "ticker": "IONQ",
+      "ticker": "APP",
       "horizon": "1M",
       "rank": 1
     },
     {
-      "ticker": "PLTR",
+      "ticker": "IONQ",
       "horizon": "1M",
       "rank": 2
     },
     {
-      "ticker": "APP",
+      "ticker": "PLTR",
       "horizon": "1M",
       "rank": 3
     },
